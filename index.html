@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>데이터가 흐르는 조직 만들기 | 마이리얼트립 성장 리포트</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-label">Observational Report 2024.04.23</div>
+            <h1 class="hero-title">데이터가 흐르는<br>조직 만들기</h1>
+            <p class="hero-subtitle">마이리얼트립의 데이터 기반 성장 전략과 조직 문화 구축 사례</p>
+            <div class="hero-meta">
+                <span class="meta-item">Growth Team</span>
+                <span class="meta-divider">·</span>
+                <span class="meta-item">MyRealTrip</span>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- Executive Summary -->
+    <section class="section section-summary">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">Executive Summary</h2>
+            </div>
+            <div class="summary-grid">
+                <div class="summary-card card-primary">
+                    <div class="card-icon">📊</div>
+                    <h3>핵심 과제</h3>
+                    <p>모두가 데이터의 중요성은 공감하나, 원할 때 원하는 데이터를 보고 실험 결과를 데이터로 확인하며 결과를 반영하는 회사는 흔치 않습니다.</p>
+                </div>
+                <div class="summary-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Growth 팀의 역할</h3>
+                    <p>핵심 지표 선정 및 관리, 데이터 파이프라인 설계 및 구축, 주제별 데이터 분석, 전사적 데이터 기반 일하는 문화 조성</p>
+                </div>
+                <div class="summary-card">
+                    <div class="card-icon">🚀</div>
+                    <h3>최종 목표</h3>
+                    <p>누구나 자유롭게 데이터를 찾아보고, 데이터 기반으로 일하는 역량을 갖춘 조직 구축</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Insight: 분석환경 구축 -->
+    <section class="section section-insight">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">분석환경 구축</h2>
+                <p class="section-description">데이터 파이프라인은 사용자와 엔지니어가 함께 만드는 것</p>
+            </div>
+
+            <div class="content-block">
+                <div class="quote-block">
+                    <blockquote>
+                        "입사 시 meme: 들어오시면 데이터 새로 쌓으셔야해요, 데이터 있긴한데 보기 힘들어요.."
+                    </blockquote>
+                </div>
+
+                <div class="insight-content">
+                    <h3 class="content-heading">구축 과정의 핵심 요소</h3>
+                    <div class="two-column-layout">
+                        <div class="column">
+                            <div class="numbered-item">
+                                <span class="item-number">Phase 1</span>
+                                <h4>Data Planning</h4>
+                                <p>Event, Property 설계 - 어떤 데이터를 기준으로 남길 것인가? 이벤트 프로퍼티와 유저 프로퍼티를 명확히 정의합니다.</p>
+                            </div>
+                            <div class="numbered-item">
+                                <span class="item-number">Phase 2</span>
+                                <h4>Data Modeling</h4>
+                                <p>데이터 정돈 - 서비스의 기본적인 주요 지표를 간단한 방법으로 확인할 수 있도록 데이터를 구조화합니다.</p>
+                            </div>
+                        </div>
+                        <div class="column">
+                            <div class="numbered-item">
+                                <span class="item-number">Phase 3</span>
+                                <h4>Data Use</h4>
+                                <p>SQL과의 만남 - 활용 목적이 명확한 언어인 SQL을 통해 누구나 데이터를 조회할 수 있도록 합니다.</p>
+                            </div>
+                            <div class="numbered-item">
+                                <span class="item-number">Phase 4</span>
+                                <h4>데이터가 흐르는 조직</h4>
+                                <p>누구나 자유롭게 데이터를 찾아보고, 간단한 쿼리는 스스로 조회하며, 분석가는 인사이트에 집중합니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h4>사내 SQL 교육의 성공 요인</h4>
+                <ul class="check-list">
+                    <li>전사 필수 교육으로 지정하고 반복 진행</li>
+                    <li>SQL 문법과 내부 DB 구조 파악을 같은 가중치로 교육</li>
+                    <li>과제와 실습을 통한 실전 학습</li>
+                    <li>회사 업무로 인한 excuse 불가</li>
+                    <li>리더가 직접 중요성을 강조하는 top-down 방식</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 데이터 활용: 지표 정의 -->
+    <section class="section section-metrics">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">데이터 활용</h2>
+                <p class="section-description">지표를 잘 정의하고 활용하는 것이 출발점</p>
+            </div>
+
+            <div class="content-block">
+                <h3 class="content-heading">지표 정의의 중요성</h3>
+                <div class="case-study">
+                    <div class="case-header">
+                        <span class="case-label">Case Study</span>
+                        <h4>결제전환율 개선하기</h4>
+                    </div>
+                    <div class="case-content">
+                        <p class="case-problem">결제전환율에 대해 생각하는 바가 사람마다 다릅니다:</p>
+                        <div class="formula-grid">
+                            <div class="formula-item">
+                                <span class="formula">결제회원수 ÷ 누적가입자수</span>
+                            </div>
+                            <div class="formula-item">
+                                <span class="formula">오늘결제회원 ÷ Daily Active User</span>
+                            </div>
+                            <div class="formula-item">
+                                <span class="formula">...</span>
+                            </div>
+                        </div>
+                        <p class="case-conclusion">정답이 있는 건 아니나 <strong>분자와 분모에 대한 기준이 명확해야</strong> 합니다.</p>
+                    </div>
+                </div>
+
+                <div class="framework-box">
+                    <h4>지표 활용 5단계 프레임워크</h4>
+                    <div class="steps-grid">
+                        <div class="step-item">
+                            <div class="step-number">1</div>
+                            <h5>개념적 정의</h5>
+                            <p>말로 정의하기</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">2</div>
+                            <h5>조작적 정의</h5>
+                            <p>측정 기준 명확히 (분자, 분모)</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">3</div>
+                            <h5>현재 수준</h5>
+                            <p>지금 35%</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">4</div>
+                            <h5>목표 수준</h5>
+                            <p>60%까지 높이기</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">5</div>
+                            <h5>임팩트</h5>
+                            <p>매출 +xx, 사용자 만족도</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-block">
+                <h3 class="content-heading">선행지표 찾기</h3>
+                <div class="insight-box">
+                    <div class="insight-icon">💡</div>
+                    <div class="insight-text">
+                        <p><strong>선행지표(원인이 되는) vs 후행지표(결과로 보여지는)</strong></p>
+                        <p>좋은 선행지표를 찾아내는 것 자체가 경쟁력입니다. 영화 '머니볼'처럼 승리를 예측할 수 있는 선행지표를 발견하는 것이 핵심입니다.</p>
+                    </div>
+                </div>
+
+                <div class="example-box">
+                    <h4>야구에서의 선행지표 사례</h4>
+                    <p>러셀 마틴은 타율 .211로 낮았지만 2년 1,500만 달러에 FA로 영입되었습니다. 그 이유는?</p>
+                    <p class="highlight-text">피치 프레이밍에 능해 스트라이크 증가 시 기대실점 감소, 볼 증가 시 기대득점 증가 효과로 <strong>1년에 팀에 80점의 효과</strong>를 줄 수 있는 포수였기 때문입니다.</p>
+                </div>
+            </div>
+
+            <div class="content-block">
+                <h3 class="content-heading">데이터 해상도 높이기</h3>
+                <div class="case-study">
+                    <div class="case-header">
+                        <span class="case-label">Best Practice</span>
+                        <h4>듀오링고의 DAU 해킹</h4>
+                    </div>
+                    <div class="case-content">
+                        <p>Active User를 20% 늘리는 것이 목표라면?</p>
+                        <div class="user-segments">
+                            <div class="segment">휴면 깬 유저</div>
+                            <div class="segment">휴면 직전 유저</div>
+                            <div class="segment">30일 안 들어온 유저</div>
+                            <div class="segment">계속 쓰고 있는 유저</div>
+                        </div>
+                        <p class="case-conclusion">유저 그룹 간 숫자가 어떻게 변하고 있는지 파악하면 <strong>할 수 있는 액션의 수준이 달라집니다.</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="warning-box">
+                <h4>⚠️ Simpson's Paradox 주의</h4>
+                <p>크로스셀 비율 개선 작업 중 전체 수치가 떨어지는 현상이 발생했습니다. 데이터를 국가별로 쪼개서 보니 모든 국가에서 비율은 상승했으나, 크로스셀이 잘 되던 일본의 비중이 낮아져 전체 합산 시 하락한 것으로 나타났습니다.</p>
+                <p class="lesson"><strong>교훈:</strong> 요약된 통계치만으로 판단하지 말고, 여러 코호트별 결과를 확인해야 합니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 실험 문화 -->
+    <section class="section section-experiment">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">성장 실험 잘하는 방법</h2>
+            </div>
+
+            <div class="content-block">
+                <div class="quote-block">
+                    <blockquote>
+                        "왜 그 많은 실험 체크리스트는 무용지물인가? → 귀찮고 어렵다."
+                    </blockquote>
+                </div>
+
+                <h3 class="content-heading">제품 개선을 위한 실험 가이드라인</h3>
+                <div class="guidelines-grid">
+                    <div class="guideline-item">
+                        <div class="guideline-number">01</div>
+                        <h4>통제변수 설정</h4>
+                        <p>유저 ID 홀짝 구분만으로는 충분하지 않습니다. 실험에 영향을 미치는 모든 변수를 control variable로 만들어 고려해야 합니다.</p>
+                    </div>
+                    <div class="guideline-item">
+                        <div class="guideline-number">02</div>
+                        <h4>기간별 변화 확인</h4>
+                        <p>요약된 통계치만으로 판단하지 말고, 시간에 따른 변화 추이를 반드시 확인합니다.</p>
+                    </div>
+                    <div class="guideline-item">
+                        <div class="guideline-number">03</div>
+                        <h4>코호트별 결과 확인</h4>
+                        <p>Simpson's Paradox를 방지하기 위해 결과가 코호트를 쪼개도 똑같이 나오는지 검증합니다.</p>
+                    </div>
+                    <div class="guideline-item">
+                        <div class="guideline-number">04</div>
+                        <h4>인과관계 vs 상관관계</h4>
+                        <p>논리적인 백업이 필요합니다. 전후관계가 맞는지, 단순히 경향성이 같이 가는 것인지 구분해야 합니다.</p>
+                    </div>
+                    <div class="guideline-item">
+                        <div class="guideline-number">05</div>
+                        <h4>가드레일 지표</h4>
+                        <p>목표를 달성하더라도 이 지표가 떨어지면 안 되는 핵심 지표를 설정합니다.</p>
+                    </div>
+                    <div class="guideline-item">
+                        <div class="guideline-number">06</div>
+                        <h4>실험 코드 정리</h4>
+                        <p>실험 종료 후 코드를 정리하고 베이스라인으로 만드는 개발 작업까지 완료해야 합니다.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <div class="case-header">
+                    <span class="case-label">실패 사례</span>
+                    <h4>항공권-숙소 추천 타이밍 실험</h4>
+                </div>
+                <div class="case-content">
+                    <div class="timeline">
+                        <div class="timeline-item error">
+                            <div class="timeline-marker">❌</div>
+                            <div class="timeline-content">
+                                <h5>1차 시도</h5>
+                                <p>항공권 결제 직후 숙소 추천 → 최저가 비교에 지친 유저들의 부정적 반응</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item error">
+                            <div class="timeline-marker">❌</div>
+                            <div class="timeline-content">
+                                <h5>2차 시도</h5>
+                                <p>평균 데이터 기반 20일 후 추천 → 망했음 (전체 평균이 아닌 나란히 예약한 사람의 데이터를 봤어야 함)</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item success">
+                            <div class="timeline-marker">✓</div>
+                            <div class="timeline-content">
+                                <h5>3차 시도</h5>
+                                <p>국가별 패턴 구분 + 실제 동시 예약자 데이터 분석 → 개선</p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="case-conclusion"><strong>Garbage in, Garbage out:</strong> 잘못된 데이터를 넣으면 잘못된 결과가 나옵니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 코로나 시기 대응 -->
+    <section class="section section-covid">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">위기 속 기회</h2>
+                <p class="section-description">코로나 시기, 제주도에 올인하다</p>
+            </div>
+
+            <div class="stat-highlight">
+                <div class="stat-number">2%</div>
+                <div class="stat-label">2020년 1월 대비 4월 거래액</div>
+            </div>
+
+            <div class="content-block">
+                <h3 class="content-heading">전략적 선택</h3>
+                <div class="strategy-box">
+                    <h4>왜 제주도였나?</h4>
+                    <ul class="arrow-list">
+                        <li>해외여행 → 1박 이상의 장기 여행으로 전환</li>
+                        <li>꾸준하고 장기적인 수요가 발생하는 곳</li>
+                        <li>여행 준비 패턴이 해외여행과 가장 유사</li>
+                    </ul>
+                    <p class="strategy-action">→ 전사가 제주도에 올인, 상주 인원을 두고 제주를 파기 시작</p>
+                </div>
+
+                <h3 class="content-heading">데이터 기반 제주 여행 상품 개발</h3>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-number">01</div>
+                        <h4>데이터 분석</h4>
+                        <p>리드타임, 교차구매율, 지역별 인기상품, 여행 목적 등을 분석하여 제주 여행 패턴 파악</p>
+                    </div>
+                    <div class="product-card highlight">
+                        <div class="product-number">02</div>
+                        <h4>인사이트 발견</h4>
+                        <p><strong>제주도 카페 패스</strong>가 가장 잘 팔림<br>
+                        20대가 렌터카를 안 빌리는 이유는 운전 자신감 부족 → <strong>버스투어 대박</strong></p>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-number">03</div>
+                        <h4>유니크 상품 개발</h4>
+                        <p>유명인과 책방에서 대담, 같이 하이킹, 안전한 불멍 등 새로운 수요 창출</p>
+                    </div>
+                </div>
+
+                <h3 class="content-heading">성장 전략 실행</h3>
+                <div class="tactics-grid">
+                    <div class="tactic-item">
+                        <div class="tactic-icon">📍</div>
+                        <h4>트래픽 확보</h4>
+                        <p>인기 상품 지도 제작 → 제휴 렌터카, 항공사에 배포 (QR로 유입 채널 파악)</p>
+                    </div>
+                    <div class="tactic-item">
+                        <div class="tactic-icon">🎥</div>
+                        <h4>전환율 개선</h4>
+                        <p>숙소 사진보다 동영상이 더 효과적 → 직원들이 캠 매달고 전부 촬영</p>
+                    </div>
+                    <div class="tactic-item">
+                        <div class="tactic-icon">🔄</div>
+                        <h4>크로스셀 강화</h4>
+                        <p>항공권 역마진 판매 → 숙소, 투어, 이벤트 등으로 수익 회수</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h4>신사업 확장</h4>
+                <div class="new-business-grid">
+                    <div class="business-item">
+                        <h5>랜선투어</h5>
+                        <p>어린이 교육 콘텐츠로 마니아층 형성 → B2B 워크샵, 팀빌딩으로 확장</p>
+                    </div>
+                    <div class="business-item">
+                        <h5>마이리얼호캉스</h5>
+                        <p>경쟁사가 가격에 집중할 때 리조트 + 자연의 소리 등 프로그램 결합으로 차별화</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Literacy -->
+    <section class="section section-literacy">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2 class="section-title">Data Literacy</h2>
+                <p class="section-description">개인과 조직의 데이터 역량 강화</p>
+            </div>
+
+            <div class="two-column-layout">
+                <div class="column">
+                    <div class="literacy-box">
+                        <h3>개인 차원</h3>
+                        <ul class="check-list">
+                            <li>기초 통계학 지식 (고등학교 확률과 통계 + 대학교 통계학 개론)</li>
+                            <li>기초적인 데이터 핸들링 스킬셋 (SQL)</li>
+                            <li>요약 데이터가 아닌 raw data를 보는 습관</li>
+                            <li>가설-검증-가설-검증 사이클</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="literacy-box">
+                        <h3>조직 차원</h3>
+                        <ul class="check-list">
+                            <li>데이터 로깅과 QA 업무에 대한 크레딧 부여</li>
+                            <li>데이터 거버넌스 유지 (한 번 망가지면 복구 어려움)</li>
+                            <li>애매한 영역의 R&R 명확히 정리</li>
+                            <li>지표와 대시보드 기반 커뮤니케이션</li>
+                            <li>가설의 퀄리티 컨트롤</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="culture-initiatives">
+                <h3 class="content-heading">데이터 문화 정착 활동</h3>
+                <div class="initiative-grid">
+                    <div class="initiative-card">
+                        <div class="initiative-icon">🏆</div>
+                        <h4>Dashboard Competition</h4>
+                        <p>각 팀에서 중요한 지표를 직접 정의하도록 하고, 데이터팀이 지원</p>
+                    </div>
+                    <div class="initiative-card">
+                        <div class="initiative-icon">📢</div>
+                        <h4>수요분석회</h4>
+                        <p>어떤 실험을 했고, 데이터로 무엇을 배웠는지 끊임없이 공유 (글쓰는 역량 중요)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Takeaways -->
+    <section class="section section-closing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2 class="section-title">Key Takeaways</h2>
+            </div>
+
+            <div class="takeaway-grid">
+                <div class="takeaway-card card-emphasis">
+                    <div class="takeaway-number">01</div>
+                    <h3>그로스는 Top-Down</h3>
+                    <p>윗선을 설득해야 하는 조직은 100% 실패합니다. 리더의 의지가 뚜렷하고 밀어붙이는 조직, 경영진 설득하지 않아도 되는 조직이 성공합니다.</p>
+                    <div class="sub-points">
+                        <p><strong>그로스 리드의 역할:</strong></p>
+                        <ul>
+                            <li>CEO를 비롯한 경영진의 전폭적인 지지 확보</li>
+                            <li>조직 외부의 간섭으로부터 보호</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="takeaway-card">
+                    <div class="takeaway-number">02</div>
+                    <h3>Production & Growth</h3>
+                    <p>그로스와 프로덕트는 따로 가야 합니다. 데이터를 보고 참고할 수 있지만, 프로덕트적 결정을 데이터에만 의존하면 안 됩니다.</p>
+                </div>
+
+                <div class="takeaway-card">
+                    <div class="takeaway-number">03</div>
+                    <h3>데이터 접근성</h3>
+                    <p>누구나 쉽게 데이터에 접근하고 인사이트를 얻을 수 있는 환경이 필요합니다. 데이터는 팀의 자산이 아니라 <strong>조직의 자산</strong>입니다.</p>
+                </div>
+            </div>
+
+            <div class="final-message">
+                <div class="message-content">
+                    <h3>데이터 활용으로 문제를 해결할 수 있는 조직</h3>
+                    <p>제주 항공권 구매자들의 숙박 크로스셀을 높이려면?<br>
+                    파트너 정산 소요 시간을 자동화할 수 있을까?<br>
+                    검색 결과 CTR을 개선하려면 화면을 어떻게 바꿔야 할까?</p>
+                    <p class="message-highlight">이런 질문들에 데이터로 답할 수 있는 조직을 만드는 것이 목표입니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h4>MyRealTrip Growth Team</h4>
+                    <p>데이터를 기반으로 서비스/비즈니스에서 마주한 문제를 푸는 일을 합니다</p>
+                </div>
+                <div class="footer-meta">
+                    <p>Report Date: 2024.04.23</p>
+                    <p>© MyRealTrip. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
